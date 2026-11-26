@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    /* Colors */
+    --bg-primary-color: #FEF3E2;
+    --bg-secondary-color: #F4AE52;
+    --bg-text-option1 : #D4621A;
+    --bg-text-option2 : #2A1A0E;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #2A1A0E;
+    background-color: var(--bg-primary-color);
+}
+.container {
+    background-color: #F4AE52;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    min-height: 65vh;
+    width: 55vh;
+}
+form{
+    margin: 2rem 0 1rem 0;
+}
+form select, button, input{
+    width: 100%;
+    border: none;
+    outline: none;
+    background-color: #F4AE52;
+    border-radius: 0.75rem;
+}
+.text{
+    font-size: 1rem ;
+    font-weight: 700;
+}
+input{
+    border: 1px solid var(--bg-text-option1);
+    font-size: 1rem;
+    height: 3rem;
+    padding-left: 0.5rem;
+    margin-top: 0.75rem;
+}
+.dropdown{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+}
+.dropdown i{
+    font-size: 1.5rem;
+    margin-top: 1rem;
+}
+option{
+    background-color: var(--bg-text-option2);
+    color: #FEF3E2;
+}
+.select-container img{
+    max-width: 2rem;
+}
+.select-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 6rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--bg-text-option1);
+    padding-left: 0.5rem;
+}
+.msg{
+    padding: 2rem 0 2rem 1rem;
+}
+button{
+    padding: 1rem;
+    font-size: 1rem;
+    background-color: var(--bg-primary-color);
+    cursor: pointer;
+}
